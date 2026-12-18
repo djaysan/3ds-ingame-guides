@@ -62,3 +62,7 @@ and its Docker image, the Luma3DS team for the plugin loader, and the GameFAQs
 authors whose walkthroughs this reads. Part of the
 [RetroModLab guides](https://guides.retromodlab.com) family, alongside the
 DS/DSpico and Miyoo/Onion readers.
+
+If this saved you time, you can support my work:
+
+[<img src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" alt="Buy Me a Coffee at ko-fi.com" height="36">](https://ko-fi.com/H2H81I6YY1)
